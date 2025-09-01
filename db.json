@@ -1,0 +1,92 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "React Workshop",
+      "description": "Learn React basics",
+      "date": "2025-08-20",
+      "location": "Online"
+    },
+    {
+      "id": 2,
+      "title": "JavaScript Conference",
+      "description": "All about JS",
+      "date": "2025-09-01",
+      "location": "San Francisco"
+    },
+    {
+      "title": "bab",
+      "description": "bb",
+      "date": "2025-08-12",
+      "id": 3
+    },
+    {
+      "title": "aa",
+      "description": "dd",
+      "date": "2025-08-05",
+      "id": 5
+    },
+    {
+      "title": "nandu@r",
+      "description": "test",
+      "date": "2025-08-12",
+      "createdBy": 2,
+      "id": 6
+    },
+    {
+      "id": 8,
+      "title": "Angular Workshop",
+      "description": "Learn Angular basics",
+      "date": "2025-08-30",
+      "location": "Online"
+    },
+    {
+      "id": 9,
+      "title": "Nodejs",
+      "description": "All about Node.js",
+      "date": "2025-09-01",
+      "location": "San Francisco"
+    }
+  ],
+  "users": [
+    {
+      "email": "nandinireddyputti@gmail.com",
+      "password": "Nandu@123",
+      "role": "user",
+      "id": 1
+    },
+    {
+      "email": "nandu@r",
+      "password": "111",
+      "role": "user",
+      "id": 2
+    }
+  ],
+  "registrations": [
+    {
+      "userId": 1,
+      "eventId": 5,
+      "id": 1
+    },
+    {
+      "userId": 1,
+      "eventId": 1,
+      "id": 2
+    },
+    {
+      "userId": 1,
+      "eventId": 2,
+      "id": 3
+    },
+    {
+      "userId": 1,
+      "eventId": 3,
+      "id": 4
+    },
+    {
+      "userId": 1,
+      "eventId": 6,
+      "id": 5
+    }
+  ]
+}
